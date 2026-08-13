@@ -9,19 +9,19 @@ const sendEmail = async (email, password) => {
   const mailOptions = {
     from: process.env.EMAIL_USER,
     to: email,
-    subject: 'Welcome to CSI Aptitude Portal',
+    subject: 'Welcome to Aptitude Portal',
     html: `
 <div style="max-width: 600px; margin: auto; font-family: Arial, sans-serif; border: 2px solid #007bff; border-radius: 10px; padding: 20px; text-align: center; background-color: #f9f9f9;"> 
   
     <div style="background-color: #2C3E50; padding: 20px; border-top-left-radius: 10px; border-top-right-radius: 10px;">
       <i class="fas fa-laptop-code" style="font-size: 50px; color: white;"></i>
-      <h2 style="color: white; margin-top: 10px;">CSI APTITUDE PORTAL</h2>
+      <h2 style="color: white; margin-top: 10px;">Aptitude Portal</h2>
     </div>
   
-    <h2 style="color: #007bff; margin: 20px 0;">WELCOME TO CSI APTITUDE PORTAL</h2>
+    <h2 style="color: #007bff; margin: 20px 0;">WELCOME TO Aptitude Portal</h2>
   
     <p style="font-size: 16px; color: #333; padding: 0 20px; text-align: justify;">
-      Congratulations! You are now part of the CSI Aptitude Portal, where learning meets opportunity. 
+      Congratulations! You are now part of the Aptitude Portal, where learning meets opportunity. 
       Get ready to enhance your problem-solving skills and challenge yourself with aptitude tests curated by experts.
     </p>
   
@@ -69,19 +69,19 @@ const sendResetPasswordEmail = async (email, resettoken) => {
   const mailOptions = {
     from: process.env.EMAIL_USER,
     to: email,
-    subject: 'Reset Your Password for CSI Aptitude Portal',
+    subject: 'Reset Your Password for Aptitude Portal',
     html: `
     <div style="max-width: 600px; margin: auto; font-family: Arial, sans-serif; border: 2px solid #007bff; border-radius: 10px; padding: 20px; text-align: center; background-color: #f9f9f9;"> 
 
       <div style="background-color: #2C3E50; padding: 20px; border-top-left-radius: 10px; border-top-right-radius: 10px;">
         <i class="fas fa-laptop-code" style="font-size: 50px; color: white;"></i>
-        <h2 style="color: white; margin-top: 10px;">CSI APTITUDE PORTAL</h2>
+        <h2 style="color: white; margin-top: 10px;">Aptitude Portal</h2>
       </div>
   
       <h2 style="color: #007bff; margin: 20px 0;">Reset Your Password</h2>
   
       <p style="font-size: 16px; color: #333; padding: 0 20px; text-align: justify; margin-bottom: 20px;">
-        We received a request to reset your password for the CSI Aptitude Portal. To proceed, please click the button below to reset your password.
+        We received a request to reset your password for the Aptitude Portal. To proceed, please click the button below to reset your password.
       </p>
   
       <hr style="border: 0; height: 1px; background: #007bff; margin: 15px 0;">
