@@ -17,7 +17,7 @@ module.exports = {
             }
         },
         seeds: {
-            directory: './src/models/seeds'
+            directory: './models/seeds'
         },
         pool: {
             min: parseInt(process.env.DATABASE_POOL_MIN),
